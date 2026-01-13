@@ -1,0 +1,517 @@
+[
+  {
+    "id": 1,
+    "en": "I am a student.",
+    "en_alts": [
+      "I'm a student",
+      "I am a student"
+    ],
+    "jp_plain": "わたしはがくせいです",
+    "jp_display": "私(わたし)は学生(がくせい)です",
+    "jp_alts": [
+      "私は学生です",
+      "わたしは学生です"
+    ]
+  },
+  {
+    "id": 2,
+    "en": "I am a teacher.",
+    "en_alts": [
+      "I'm a teacher",
+      "I am a teacher"
+    ],
+    "jp_plain": "わたしはせんせいです",
+    "jp_display": "私(わたし)は先生(せんせい)です",
+    "jp_alts": [
+      "私は先生です",
+      "わたしは先生です"
+    ]
+  },
+  {
+    "id": 3,
+    "en": "This is a book.",
+    "en_alts": [
+      "This is a book"
+    ],
+    "jp_plain": "これはほんです",
+    "jp_display": "これは本(ほん)です",
+    "jp_alts": [
+      "これは本です"
+    ]
+  },
+  {
+    "id": 4,
+    "en": "That is a cat.",
+    "en_alts": [
+      "That is a cat"
+    ],
+    "jp_plain": "それはねこです",
+    "jp_display": "それは猫(ねこ)です",
+    "jp_alts": [
+      "それは猫です"
+    ]
+  },
+  {
+    "id": 5,
+    "en": "My name is Tanaka.",
+    "en_alts": [
+      "My name is Tanaka",
+      "I'm Tanaka"
+    ],
+    "jp_plain": "わたしのなまえはたなかです",
+    "jp_display": "私(わたし)の名前(なまえ)は田中(たなか)です",
+    "jp_alts": [
+      "わたしの名前はたなかです",
+      "私の名前は田中です"
+    ]
+  },
+  {
+    "id": 6,
+    "en": "I am from Japan.",
+    "en_alts": [
+      "I'm from Japan",
+      "I am from Japan"
+    ],
+    "jp_plain": "わたしはにほんからきました",
+    "jp_display": "私(わたし)は日本(にほん)から来(き)ました",
+    "jp_alts": [
+      "私は日本から来ました",
+      "わたしは日本から来ました"
+    ]
+  },
+  {
+    "id": 7,
+    "en": "I live in Chicago.",
+    "en_alts": [
+      "I live in Chicago"
+    ],
+    "jp_plain": "わたしはシカゴにすんでいます",
+    "jp_display": "私(わたし)はシカゴに住(す)んでいます",
+    "jp_alts": [
+      "私はシカゴに住んでいます"
+    ]
+  },
+  {
+    "id": 8,
+    "en": "I like sushi.",
+    "en_alts": [
+      "I like sushi"
+    ],
+    "jp_plain": "わたしはすしがすきです",
+    "jp_display": "私(わたし)はすしが好(す)きです",
+    "jp_alts": [
+      "私はすしが好きです",
+      "わたしはすしが好きです"
+    ]
+  },
+  {
+    "id": 9,
+    "en": "I don't like coffee.",
+    "en_alts": [
+      "I don't like coffee",
+      "I do not like coffee"
+    ],
+    "jp_plain": "わたしはコーヒーがすきじゃありません",
+    "jp_display": "私(わたし)はコーヒーが好(す)きじゃありません",
+    "jp_alts": [
+      "私はコーヒーが好きじゃありません",
+      "わたしはコーヒーが好きではありません",
+      "わたしはコーヒーがすきではありません"
+    ]
+  },
+  {
+    "id": 10,
+    "en": "Do you speak Japanese?",
+    "en_alts": [
+      "Do you speak Japanese",
+      "Can you speak Japanese?"
+    ],
+    "jp_plain": "にほんごをはなしますか",
+    "jp_display": "日本語(にほんご)を話(はな)しますか",
+    "jp_alts": [
+      "日本語を話しますか",
+      "にほんごを話しますか"
+    ]
+  },
+  {
+    "id": 11,
+    "en": "Please speak slowly.",
+    "en_alts": [
+      "Please speak slowly",
+      "Speak slowly, please"
+    ],
+    "jp_plain": "ゆっくりはなしてください",
+    "jp_display": "ゆっくり話(はな)してください",
+    "jp_alts": [
+      "ゆっくり話してください"
+    ]
+  },
+  {
+    "id": 12,
+    "en": "Where is the station?",
+    "en_alts": [
+      "Where is the station",
+      "Where is the train station?"
+    ],
+    "jp_plain": "えきはどこですか",
+    "jp_display": "駅(えき)はどこですか",
+    "jp_alts": [
+      "駅はどこですか"
+    ]
+  },
+  {
+    "id": 13,
+    "en": "The bathroom is over there.",
+    "en_alts": [
+      "The bathroom is over there",
+      "The restroom is over there"
+    ],
+    "jp_plain": "トイレはあそこです",
+    "jp_display": "トイレはあそこです",
+    "jp_alts": [
+      "お手洗いはあそこです"
+    ]
+  },
+  {
+    "id": 14,
+    "en": "What time is it now?",
+    "en_alts": [
+      "What time is it now",
+      "What time is it?"
+    ],
+    "jp_plain": "いまなんじですか",
+    "jp_display": "今(いま)何時(なんじ)ですか",
+    "jp_alts": [
+      "今何時ですか",
+      "いま何時ですか"
+    ]
+  },
+  {
+    "id": 15,
+    "en": "It's three o'clock.",
+    "en_alts": [
+      "It's three o'clock",
+      "It is three o'clock"
+    ],
+    "jp_plain": "さんじです",
+    "jp_display": "三時(さんじ)です",
+    "jp_alts": [
+      "3時です"
+    ]
+  },
+  {
+    "id": 16,
+    "en": "I have a dog.",
+    "en_alts": [
+      "I have a dog"
+    ],
+    "jp_plain": "わたしはいぬがいます",
+    "jp_display": "私(わたし)は犬(いぬ)がいます",
+    "jp_alts": [
+      "私は犬がいます",
+      "わたしは犬がいます"
+    ]
+  },
+  {
+    "id": 17,
+    "en": "There is a cat in the room.",
+    "en_alts": [
+      "There is a cat in the room",
+      "A cat is in the room"
+    ],
+    "jp_plain": "へやにねこがいます",
+    "jp_display": "部屋(へや)に猫(ねこ)がいます",
+    "jp_alts": [
+      "へやに猫がいます",
+      "部屋に猫がいます"
+    ]
+  },
+  {
+    "id": 18,
+    "en": "I want water, please.",
+    "en_alts": [
+      "Water, please",
+      "I want water, please"
+    ],
+    "jp_plain": "みずをください",
+    "jp_display": "水(みず)をください",
+    "jp_alts": [
+      "水をください"
+    ]
+  },
+  {
+    "id": 19,
+    "en": "Please give me this.",
+    "en_alts": [
+      "Please give me this",
+      "This, please"
+    ],
+    "jp_plain": "これをください",
+    "jp_display": "これをください",
+    "jp_alts": [
+      "これください"
+    ]
+  },
+  {
+    "id": 20,
+    "en": "How much is this?",
+    "en_alts": [
+      "How much is this"
+    ],
+    "jp_plain": "これはいくらですか",
+    "jp_display": "これはいくらですか",
+    "jp_alts": []
+  },
+  {
+    "id": 21,
+    "en": "It's 500 yen.",
+    "en_alts": [
+      "It's 500 yen",
+      "It is 500 yen"
+    ],
+    "jp_plain": "ごひゃくえんです",
+    "jp_display": "五百円(ごひゃくえん)です",
+    "jp_alts": [
+      "500円です"
+    ]
+  },
+  {
+    "id": 22,
+    "en": "I go to school every day.",
+    "en_alts": [
+      "I go to school every day"
+    ],
+    "jp_plain": "わたしはまいにちがっこうへいきます",
+    "jp_display": "私(わたし)は毎日(まいにち)学校(がっこう)へ行(い)きます",
+    "jp_alts": [
+      "私は毎日学校へ行きます"
+    ]
+  },
+  {
+    "id": 23,
+    "en": "I studied Japanese yesterday.",
+    "en_alts": [
+      "I studied Japanese yesterday",
+      "I studied Japanese."
+    ],
+    "jp_plain": "きのうにほんごをべんきょうしました",
+    "jp_display": "昨日(きのう)日本語(にほんご)を勉強(べんきょう)しました",
+    "jp_alts": [
+      "昨日日本語を勉強しました"
+    ]
+  },
+  {
+    "id": 24,
+    "en": "I will eat ramen tomorrow.",
+    "en_alts": [
+      "I will eat ramen tomorrow",
+      "I'll eat ramen tomorrow"
+    ],
+    "jp_plain": "あしたラーメンをたべます",
+    "jp_display": "明日(あした)ラーメンを食(た)べます",
+    "jp_alts": [
+      "明日ラーメンを食べます"
+    ]
+  },
+  {
+    "id": 25,
+    "en": "What do you like?",
+    "en_alts": [
+      "What do you like"
+    ],
+    "jp_plain": "なにがすきですか",
+    "jp_display": "何(なに)が好(す)きですか",
+    "jp_alts": [
+      "何が好きですか"
+    ]
+  },
+  {
+    "id": 26,
+    "en": "I like music.",
+    "en_alts": [
+      "I like music"
+    ],
+    "jp_plain": "おんがくがすきです",
+    "jp_display": "音楽(おんがく)が好(す)きです",
+    "jp_alts": [
+      "音楽が好きです"
+    ]
+  },
+  {
+    "id": 27,
+    "en": "I can speak a little Japanese.",
+    "en_alts": [
+      "I can speak a little Japanese",
+      "I speak a little Japanese"
+    ],
+    "jp_plain": "にほんごがすこしはなせます",
+    "jp_display": "日本語(にほんご)が少(すこ)し話(はな)せます",
+    "jp_alts": [
+      "日本語が少し話せます"
+    ]
+  },
+  {
+    "id": 28,
+    "en": "I don't understand.",
+    "en_alts": [
+      "I don't understand",
+      "I do not understand"
+    ],
+    "jp_plain": "わかりません",
+    "jp_display": "分(わ)かりません",
+    "jp_alts": [
+      "分かりません"
+    ]
+  },
+  {
+    "id": 29,
+    "en": "Please help me.",
+    "en_alts": [
+      "Please help me",
+      "Help me, please"
+    ],
+    "jp_plain": "たすけてください",
+    "jp_display": "助(たす)けてください",
+    "jp_alts": [
+      "助けてください"
+    ]
+  },
+  {
+    "id": 30,
+    "en": "Let's go together.",
+    "en_alts": [
+      "Let's go together"
+    ],
+    "jp_plain": "いっしょにいきましょう",
+    "jp_display": "一緒(いっしょ)に行(い)きましょう",
+    "jp_alts": [
+      "一緒に行きましょう"
+    ]
+  },
+  {
+    "id": 31,
+    "en": "Today is Monday.",
+    "en_alts": [
+      "Today is Monday"
+    ],
+    "jp_plain": "きょうはげつようびです",
+    "jp_display": "今日(きょう)は月曜日(げつようび)です",
+    "jp_alts": [
+      "今日は月曜日です"
+    ]
+  },
+  {
+    "id": 32,
+    "en": "It's cold today.",
+    "en_alts": [
+      "It's cold today",
+      "It is cold today"
+    ],
+    "jp_plain": "きょうはさむいです",
+    "jp_display": "今日(きょう)は寒(さむ)いです",
+    "jp_alts": [
+      "今日は寒いです"
+    ]
+  },
+  {
+    "id": 33,
+    "en": "I will go by train.",
+    "en_alts": [
+      "I will go by train",
+      "I'll go by train"
+    ],
+    "jp_plain": "でんしゃでいきます",
+    "jp_display": "電車(でんしゃ)で行(い)きます",
+    "jp_alts": [
+      "電車で行きます"
+    ]
+  },
+  {
+    "id": 34,
+    "en": "I ate breakfast.",
+    "en_alts": [
+      "I ate breakfast"
+    ],
+    "jp_plain": "あさごはんをたべました",
+    "jp_display": "朝(あさ)ご飯(はん)を食(た)べました",
+    "jp_alts": [
+      "朝ご飯を食べました"
+    ]
+  },
+  {
+    "id": 35,
+    "en": "I will drink tea.",
+    "en_alts": [
+      "I will drink tea",
+      "I'll drink tea"
+    ],
+    "jp_plain": "おちゃをのみます",
+    "jp_display": "お茶(ちゃ)を飲(の)みます",
+    "jp_alts": [
+      "お茶を飲みます"
+    ]
+  },
+  {
+    "id": 36,
+    "en": "Please wait a moment.",
+    "en_alts": [
+      "Please wait a moment",
+      "Please wait a little"
+    ],
+    "jp_plain": "ちょっとまってください",
+    "jp_display": "ちょっと待(ま)ってください",
+    "jp_alts": [
+      "少し待ってください"
+    ]
+  },
+  {
+    "id": 37,
+    "en": "Where are you going?",
+    "en_alts": [
+      "Where are you going"
+    ],
+    "jp_plain": "どこへいきますか",
+    "jp_display": "どこへ行(い)きますか",
+    "jp_alts": [
+      "どこへ行きますか"
+    ]
+  },
+  {
+    "id": 38,
+    "en": "I'm going to the library.",
+    "en_alts": [
+      "I'm going to the library",
+      "I am going to the library"
+    ],
+    "jp_plain": "としょかんへいきます",
+    "jp_display": "図書館(としょかん)へ行(い)きます",
+    "jp_alts": [
+      "図書館へ行きます"
+    ]
+  },
+  {
+    "id": 39,
+    "en": "I have two sisters.",
+    "en_alts": [
+      "I have two sisters"
+    ],
+    "jp_plain": "わたしはしまいがふたりいます",
+    "jp_display": "私(わたし)は姉妹(しまい)が二人(ふたり)います",
+    "jp_alts": [
+      "私は姉妹が二人います"
+    ]
+  },
+  {
+    "id": 40,
+    "en": "I want to buy this.",
+    "en_alts": [
+      "I want to buy this",
+      "I'd like to buy this"
+    ],
+    "jp_plain": "これをかいたいです",
+    "jp_display": "これを買(か)いたいです",
+    "jp_alts": [
+      "これを買いたいです"
+    ]
+  }
+]
